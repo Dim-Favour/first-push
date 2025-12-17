@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Stack+Sans+Notch:wght@200..700&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap');
+
+
+:root {
+    --primary-color: #F1580C;
+    --logo-font: "Goldman", sans-serif;
+    --text-font: "Inter", sans-serif;
+    --logo-font-size: 20px;
+    --nav-font-size: 18px;
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    width: 100vw;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+}
+
+header .container {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    width: 30%;
+    font-family: var(--logo-font);
+    font-size: var(--logo-font-size);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 5px;
+}
+
+header .logo img {
+    width: 12%;
+}
+
+header form {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    font-family: var(--text-font);
+}
+
+header form button {
+    width: 20px;
+    background-color: inherit;
+    border: none;
+}
+
+header form button img {
+    width: 100%;
+    object-fit: contain;
+}
+
+header form input[type='text'] {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    border-radius: 0;
+    transition: border-bottom ease 1s;
+}
+
+header form input[type='text']:focus {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    outline: none;
+    border-bottom: 1px solid black;
+    border-radius: 0;
+}
+
+
+
+
+nav {
+    width: 100%;
+    background-color: var(--primary-color);
+    opacity: 75%;
+    color: #fff;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--text-font);
+    font-size: var(--nav-font-size);
+}
+
+nav .container {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.links ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.links ul .dropdown hr {
+    width: 14px;
+    height: 2px;
+    background-color: black;
+    margin: auto;
+}
+
+.links ul .dropdown ul {
+    display: block;
+    position: absolute;
+    list-style: none;
+}
+
+.links ul .dropdown ul a {
+    text-decoration: none;
+}
+.hero img{
+    width: 100%;
+}
+.hero h2{
+    position: absolute;
+    top: 39%;
+    left: 10.3%;
+    font-weight: 500;
+    color: #fff;
+    background-color: rgb(33, 23, 66);
+}
+.hero h1{
+    position: absolute;
+    top: 50%;
+    width: 40vw;
+    font-size: 60px;
+    left: 10.3%;
+    font-weight: bold;
+    color: #fff;
+}
+.hero p{
+    position: absolute;
+    top: 87%;
+    width: 44vw;
+    font-size: 17px;
+    left: 10.3%;
+    font-weight: lighter;
+    color: #fff;
+}
+.hero button{
+    position: absolute;
+    margin-top: 10px;
+    top: 98%;
+    width: 10vw;
+    font-size: 17px;
+    left: 10.3%;
+    font-weight: lighter;
+    color: #fff;
+    background-color: #f1580c;
+    border: none;
+    padding: 10px;
+}
+.hero button img{
+    width: 22px;
+}
+.hero .fact button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.king{
+    margin-left: 140px;
+    margin-top: 80px;
+    display: flex;
+    gap: 90px;
+}
+.King .main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+}
+.king .main h2{
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+.king .main p{
+    width: 29vw;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.king .main button{
+    margin-top: 20px;
+    width: 10vw;
+    font-size: 17px;
+    font-weight: lighter;
+    color: #fff;
+    background-color: #f1580c;
+    border: none;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.king .main button img{
+    width: 22px;
+}
+.king .photo img{
+    width: 30vw;
+    top: 50%;
+    margin-bottom: 10px;
+}
+.dips{
+    position: absolute;
+}
+.background img{
+    width: 100%;
+    display: block;
+}
+.clip{
+    position: absolute;
+    flex-direction: column;
+    left: 50%;
+    background: white;
+    display: flex;
+    transform: translateX(-50%);
+    width: 50%;
+    gap: 20px;
+    top: -30%;
+    padding: 73px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-radius: 8px;
+}
+.clip h2{
+    font-weight: bold;
+}
+.clip p{
+    width: 22vw;
+    font-weight: bold;
+}
+.kling{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kling .big-image img{
+    position: relative;
+    width: 48%;
+    margin-left: 160px;
+    left: 90%;
+    transform: translateY(-30%);
+}
+.kling .small-image img{
+    position: relative;
+    width: 43%;
+    left: -90%;
+    margin-top: 219px;
+    background-color: #fff;
+    padding: 10px;
+    margin-right: 80px;
+    top: -80px;
+}
+.jingle{
+    background-color: #e6dddd;
+    width: 100vw;
+    height: 88vh;
+}
+.kindle{
+    position: relative;
+    background-color: #091d5e;
+    width: 52vw;
+    height: 88vh;
+    margin-top: -566px;
+}
+
+.fight img{
+    position: relative;
+    width: 40%;
+    height: 10%;
+    margin-top: -450px;
+    top: -73px;
+    margin-left: 250px;
+}
