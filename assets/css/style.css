@@ -16,13 +16,13 @@
 }
 
 body {
-    width: 100vw;
+    width: 100%;
     box-sizing: border-box;
     overflow-x: hidden;
 }
 
 .container {
-    width: 80%;
+    width: 100%;
     margin: auto;
 }
 
@@ -31,7 +31,7 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 60px;
+    height: 90px;
 }
 
 header .container {
@@ -39,6 +39,9 @@ header .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+.container h2{
+    font-size: 60px;
 }
 
 header .logo {
@@ -92,16 +95,23 @@ header form input[type='text']:focus {
     border-bottom: 1px solid black;
     border-radius: 0;
 }
-
-
-
+header .search{
+    gap: 25px;
+}
+header .search input{
+    font-size: 22px;
+}
+header .search img{
+    position: relative;
+    width: 2vw;
+}
 
 nav {
     width: 100%;
     background-color: var(--primary-color);
     opacity: 75%;
     color: #fff;
-    height: 60px;
+    height: 80px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -121,7 +131,8 @@ nav .container {
     justify-content: space-between;
     align-items: center;
     list-style: none;
-    gap: 20px;
+    gap: 70px;
+    font-size: 30px;
 }
 
 .links ul .dropdown hr {
@@ -129,6 +140,9 @@ nav .container {
     height: 2px;
     background-color: black;
     margin: auto;
+}
+.container .call_to_action{
+    font-size: 31px;
 }
 
 .links ul .dropdown ul {
@@ -147,15 +161,19 @@ nav .container {
     position: absolute;
     top: 39%;
     left: 10.3%;
+    padding: 10px;
+    font-size: 50px;
     font-weight: 500;
+    border-left: 10px solid #F1580C;
+    border-radius: 20px;
     color: #fff;
-    background-color: rgb(33, 23, 66);
+    background-color: rgba(33, 23, 66, 0.8);
 }
 .hero h1{
     position: absolute;
     top: 50%;
-    width: 40vw;
-    font-size: 60px;
+    width: 35vw;
+    font-size: 100px;
     left: 10.3%;
     font-weight: bold;
     color: #fff;
@@ -163,8 +181,8 @@ nav .container {
 .hero p{
     position: absolute;
     top: 87%;
-    width: 44vw;
-    font-size: 17px;
+    width: 34vw;
+    font-size: 27px;
     left: 10.3%;
     font-weight: lighter;
     color: #fff;
@@ -174,13 +192,14 @@ nav .container {
     margin-top: 10px;
     top: 98%;
     width: 10vw;
-    font-size: 17px;
+    font-size: 27px;
+    border-radius: 10px;
     left: 10.3%;
     font-weight: lighter;
     color: #fff;
     background-color: #f1580c;
     border: none;
-    padding: 10px;
+    padding: 20px;
 }
 .hero button img{
     width: 22px;
@@ -192,7 +211,7 @@ nav .container {
     gap: 10px;
 }
 .king{
-    margin-left: 140px;
+    margin-left: 263px;
     margin-top: 80px;
     display: flex;
     gap: 90px;
@@ -207,25 +226,29 @@ nav .container {
 .king .main h2{
     font-weight: bold;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 30px;
+    font-size: 46px;
+    margin-bottom: 40px;
 }
 .king .main p{
-    width: 29vw;
-    font-size: 20px;
+    width: 39vw;
+    font-size: 27px;
     margin-top: 10px;
+    margin-bottom: 40px;
+
 }
 .king .main button{
     margin-top: 20px;
     width: 10vw;
-    font-size: 17px;
+    font-size: 27px;
     font-weight: lighter;
     color: #fff;
     background-color: #f1580c;
     border: none;
-    padding: 10px;
+    padding: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
+    border-radius: 10px;
     gap: 10px;
 }
 .king .main button img{
@@ -252,16 +275,19 @@ nav .container {
     transform: translateX(-50%);
     width: 50%;
     gap: 20px;
-    top: -30%;
-    padding: 73px;
+    top: -200px;
+    padding: 110px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.2);
     border-radius: 8px;
 }
 .clip h2{
     font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 10px;
 }
 .clip p{
     width: 22vw;
+    font-size: 32px;
     font-weight: bold;
 }
 .kling{
@@ -272,8 +298,8 @@ nav .container {
 }
 .kling .big-image img{
     position: relative;
-    width: 48%;
-    margin-left: 160px;
+    width: 468px;
+    margin-left: 560px;
     left: 90%;
     transform: translateY(-30%);
 }
@@ -283,8 +309,8 @@ nav .container {
     left: -90%;
     margin-top: 219px;
     background-color: #fff;
-    padding: 10px;
-    margin-right: 80px;
+    padding: 13px;
+    margin-right: 310px;
     top: -80px;
 }
 .jingle{
@@ -297,14 +323,47 @@ nav .container {
     background-color: #091d5e;
     width: 52vw;
     height: 88vh;
-    margin-top: -566px;
+    margin-top: -1030px;
 }
 
 .fight img{
     position: relative;
     width: 40%;
     height: 10%;
-    margin-top: -450px;
-    top: -73px;
-    margin-left: 250px;
+    margin-top: -1000px;
+    top: -100px;
+    margin-left: 490px;
 }
+.slant-box{
+    position: relative;
+    width: 400px;
+    height: 100px;
+    background: linear-gradient(60deg, #F1580C 45%, #e98654 40%);
+    margin-top: -230px;
+    margin-left: 770px;
+    display: flex;
+    padding: 20px;
+    gap: 23px;
+    align-items: center;
+    justify-content: space-between;
+}
+.slant-box img{
+    margin-top: 6px;
+    margin-left: 41px;
+    margin-bottom: 4px;
+}
+.slant-box p{
+    margin-bottom: 2px;
+    font-size: 30px;
+}
+.general{
+    position: relative;
+    margin-top: 150em;
+    text-align: center;
+}
+.why{
+    font-size: 30px;
+    margin-bottom: 25px;
+    margin-right: 100px;
+}
+
